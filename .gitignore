@@ -1,0 +1,95 @@
+# ==============================================================
+# Terraform
+# ==============================================================
+
+# Local .terraform directory (provider binaries, modules cache)
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files — may contain sensitive data
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfstate.d/
+
+# Terraform plan output files
+*.tfplan
+*.tfplan.json
+
+# Crash log
+crash.log
+crash.*.log
+
+# Override files (local developer overrides — not for sharing)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ==============================================================
+# Variable files that may contain real subscription IDs / secrets
+# ==============================================================
+
+# Auto-loaded var files — use example files instead
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Local customisation files
+local.tfvars
+local.tfvars.json
+my.tfvars
+secrets.tfvars
+
+# ==============================================================
+# Credentials & keys
+# ==============================================================
+
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.env
+.env.*
+
+# ==============================================================
+# OS / editor noise
+# ==============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+# Keep .vscode/extensions.json if you want to recommend extensions
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vim / Emacs swap files
+*.swp
+*.swo
+*~
+\#*\#
+
+# ==============================================================
+# Logs & temporary files
+# ==============================================================
+
+*.log
+*.tmp
+*.bak
